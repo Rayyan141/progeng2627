@@ -42,6 +42,7 @@ void find_words(const std::vector<std::string>& grid, const std::vector<std::str
                 if( a == w){
 
                     solution.push_back(a);
+                    a = "";
                 }
 
             }
@@ -73,6 +74,7 @@ void find_words(const std::vector<std::string>& grid, const std::vector<std::str
                 if( b == w){
 
                     solution.push_back(b);
+                    b = "";
                 }
             }
         }
